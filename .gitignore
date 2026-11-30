@@ -1,0 +1,6 @@
+node_modules/
+dist/
+work/
+local-settings.json
+firmware/**/secrets.h
+firmware/**/config.h

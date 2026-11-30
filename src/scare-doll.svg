@@ -1,0 +1,52 @@
+<svg class="scare-doll" viewBox="0 0 640 560" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="scare-porcelain" cx="46%" cy="39%" r="65%">
+      <stop stop-color="#d3b09c"/>
+      <stop offset=".6" stop-color="#947169"/>
+      <stop offset="1" stop-color="#3a242e"/>
+    </radialGradient>
+    <radialGradient id="scare-socket">
+      <stop offset=".53" stop-color="#0d0711"/>
+      <stop offset="1" stop-color="#49252f"/>
+    </radialGradient>
+    <linearGradient id="scare-hair" x2=".8" y2="1">
+      <stop stop-color="#2f1825"/>
+      <stop offset=".45" stop-color="#100a16"/>
+      <stop offset="1" stop-color="#080710"/>
+    </linearGradient>
+    <clipPath id="scare-top-band"><path d="M0 222h640v25H0z"/></clipPath>
+    <clipPath id="scare-bottom-band"><path d="M0 328h640v30H0z"/></clipPath>
+    <g id="scare-head">
+      <path d="M154 560c9-64 58-111 166-114 107 2 151 49 167 114Z" fill="#3b202a"/>
+      <path d="m244 490 76 56 81-55-47-40-68-3Z" fill="#6a4448"/>
+      <path d="M134 257C120 100 198 24 312 20c133-5 211 95 193 238l-22 158-76 46-59-38-64 5-70 39-67-43Z" fill="url(#scare-hair)" stroke="#3d2534" stroke-width="4"/>
+      <path d="M166 272c-28-22-39 0-27 42 5 19 18 36 36 37m296-80c29-20 40 7 25 45-7 20-17 33-35 34" fill="url(#scare-porcelain)" stroke="#35222a" stroke-width="5"/>
+      <path d="M176 147C211 86 372 79 449 140l28 101-10 85c-8 63-70 140-142 151-54 9-119-52-147-114-13-29-19-75-23-109Z" fill="url(#scare-porcelain)" stroke="#3d2a31" stroke-width="5"/>
+      <path d="M159 243c-19-65-8-129 26-169 46-55 138-72 221-30 57 28 91 90 86 176l-19 28-28-75-39 7 6-55-60 51-15-43-74 42 2-42-56 53-25-9-17 87Z" fill="url(#scare-hair)"/>
+      <path d="M200 152c31-54 69-72 116-90m-70 102c36-63 94-97 155-80m25 79c7-29 1-64-18-91m52 70c17 33 22 73 15 108" fill="none" stroke="#523444" stroke-width="4" opacity=".63"/>
+      <path d="M188 240q43-46 105-13m54 5q54-40 105 3" fill="none" stroke="#4b2b36" stroke-width="13" stroke-linecap="round"/>
+      <path d="M183 268q46-55 109-13l6 38q-54 54-112 0Zm165-17q58-38 106 15l-6 28q-55 51-108-2Z" fill="url(#scare-socket)"/>
+      <ellipse cx="246" cy="277" rx="24" ry="26" fill="#bc958e"/>
+      <ellipse cx="401" cy="276" rx="23" ry="25" fill="#bd9d92"/>
+      <ellipse cx="252" cy="278" rx="14" ry="20" fill="#602339"/>
+      <ellipse cx="394" cy="277" rx="14" ry="20" fill="#602339"/>
+      <ellipse cx="253" cy="280" rx="8" ry="15" fill="#160a16"/>
+      <ellipse cx="393" cy="279" rx="8" ry="15" fill="#160a16"/>
+      <circle cx="256" cy="270" r="4.5" fill="#ddccc4"/>
+      <circle cx="396" cy="267" r="4" fill="#ddccc4"/>
+      <path d="M323 282q-8 26-18 55 12 12 34 2m-19 12 11 7" fill="none" stroke="#68414b" stroke-width="4" stroke-linecap="round"/>
+      <path d="M252 374q34 9 65-9 29 18 72 5-20 63-66 65-48 0-71-61Z" fill="#1e0c1c" stroke="#5a263a" stroke-width="6"/>
+      <path d="M266 380q25 6 53-5 29 10 56 3l-9 14q-45 10-87 1Z" fill="#c19789"/>
+      <path d="m288 381 3 14m26-16 1 18m25-16-1 15" stroke="#6f454d" stroke-width="3"/>
+      <path d="m179 182 20 25-7 13 17 22m-17-25-13-2m277-33-21 26 7 14-16 19m14-19 15-6m-17 119-23 26 9 16-24 25m17-39-19-1m-205-27 14 29-8 17 21 20m-15-31 20-3m57 61 21-11 8 9 23-10" fill="none" stroke="#492d3b" stroke-width="3" stroke-linecap="round"/>
+      <path d="M211 328q19 14 39 3m143-2q25 6 38-9" fill="none" stroke="#874452" stroke-width="9" opacity=".45"/>
+    </g>
+  </defs>
+  <use href="#scare-head"/>
+  <g clip-path="url(#scare-top-band)" opacity=".67">
+    <use href="#scare-head" transform="translate(-21 0)" class="scare-cyan"/>
+  </g>
+  <g clip-path="url(#scare-bottom-band)" opacity=".61">
+    <use href="#scare-head" transform="translate(23 0)" class="scare-magenta"/>
+  </g>
+</svg>
